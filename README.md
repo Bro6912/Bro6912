@@ -1,7 +1,7 @@
 # 💫 About Me:
-<br>IDK MAN<br> 
-<br>Currently Exploring Myself<br>
-<!-- 🔭 I’m currently working on "NOTHING" <!-- <br>👯 I’m looking to collaborate on "T-T"<br>🤝 I’m looking for help with "Bleh" --><br>🌱 I’m currently learning "SOCIAL SKILLS"<br>💬 Ask me about "DON'T ASK"<br>⚡ Fun fact "LIFE IS TOUGH" -->
+<br>IDK MAN
+Currently Exploring Myself<br>
+<!-- 🔭 I’m currently working on "NOTHING" <!-- <br>👯 I’m looking to collaborate on "T-T"<br>🤝 I’m looking for help with "Bleh" <br>🌱 I’m currently learning "SOCIAL SKILLS"<br>💬 Ask me about "DON'T ASK"<br>⚡ Fun fact "LIFE IS TOUGH" -->
 
 
 # 🌐 Socials:
